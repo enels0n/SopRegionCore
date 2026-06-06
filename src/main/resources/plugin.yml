@@ -1,0 +1,22 @@
+name: ${project.artifactId}
+main: net.enelson.sopregioncore.SopRegionCorePlugin
+version: ${project.version}
+api-version: 1.16
+authors: [E_NeLsOn]
+depend: [SopLib, WorldGuard, WorldEdit]
+softdepend: [SopCustomBlocks, SopItemsCreator]
+
+commands:
+  sopregioncore:
+    aliases: [src]
+    usage: /<command>
+
+permissions:
+  sopregioncore.use:
+    default: true
+  sopregioncore.admin:
+    default: op
+  sopregioncore.bypass.access:
+    default: op
+  sopregioncore.bypass.limit:
+    default: op

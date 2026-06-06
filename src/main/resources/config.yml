@@ -1,0 +1,89 @@
+messages:
+  prefix: "&6SopRegionCore &8| &r"
+  no-permission: "&cYou do not have permission to do this."
+  player-only: "&cOnly players can use this command."
+  reloaded: "&aSopRegionCore reloaded."
+  item-given: "&aGiven &f%type% &ax%amount%."
+  core-created: "&aCore placed."
+  core-removed: "&eCore removed."
+  core-busy: "&cThis block is already used by another core."
+  invalid-core-item: "&cThis item is not a region core."
+  startup-denied: "&cYou are not allowed to start this core."
+  core-started: "&aCore startup initiated."
+  no-fuel: "&cThere is no valid fuel in the tank."
+  conflict-region: "&cCannot start core because it would intersect region &f%region%&c."
+  conflict-core: "&cCannot start core because it would intersect another active core."
+  limit-reached: "&cYou have reached your region core limit."
+  member-added: "&aAdded &f%player% &ato this core."
+  member-removed: "&eRemoved &f%player% &efrom this core."
+  no-access: "&cYou cannot use this core."
+  no-nearby-core: "&cNo nearby accessible core was found."
+  info-line-1: "&eState: &f%state%"
+  info-line-2: "&eOwner: &f%owner%"
+  info-line-3: "&eRadius: &f%radius%&7/&f%max_radius%"
+  info-line-4: "&eFuel: &f%fuel%"
+  list-header: "&eMembers:"
+  startup-ready: "&aCore is now fully active."
+  shrinking: "&6Fuel depleted. Region is shrinking."
+  stopped: "&cCore stopped and region was removed."
+
+ownership:
+  startup-mode: "placer_only"
+
+breaking:
+  mode: "owner_when_active"
+
+overlap:
+  allowed-region-ids: []
+
+gui:
+  title: "&8Region Core"
+  fuel-slots: [10, 11, 12, 13, 14, 15, 16]
+  start-slot: 22
+  status-slot: 4
+  filler-material: "BLACK_STAINED_GLASS_PANE"
+
+core-types:
+  basic:
+    radius: 16
+    startup-seconds: 10
+    shutdown-seconds: 600
+    place-item:
+      material: HEART_OF_THE_SEA
+      model-data: 1001
+      name: "&bBasic Region Core"
+      lore:
+        - "&7Creates a private region"
+        - "&7Radius: &f16"
+    visuals:
+      inactive: "LIGHT_GRAY_WOOL"
+      starting: "YELLOW_WOOL"
+      active: "LIME_WOOL"
+      fuel_depleted: "RED_WOOL"
+      shrinking: "BLACK_WOOL"
+    core-protection:
+      explosions: true
+      tnt: true
+      creeper: true
+      pistons: true
+      burn: true
+    flags:
+      block-break: deny
+      block-place: deny
+      use: deny
+      chest-access: deny
+      pvp: deny
+
+fuels:
+  coal:
+    item: "COAL"
+    burn-seconds: 300
+  charcoal:
+    item: "CHARCOAL"
+    burn-seconds: 300
+  canister_small:
+    item: "SopItemsCreator:canister_small"
+    burn-seconds: 1800
+
+storage:
+  save-interval-seconds: 30
